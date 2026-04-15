@@ -6,7 +6,7 @@ export const portfolioData = {
   linkedin: "https://linkedin.com/in/sudhirsurya",
   github: "https://github.com/sudhirsurya",
   summary: "Computer Science Engineering student with strong foundation in web development, database management, and programming. Demonstrated leadership through technical club management and research presentations. Seeking software development opportunities to apply technical skills and contribute to innovative solutions.",
-  profileImage: "/@fs/C:/Users/skstm/.gemini/antigravity/brain/3ff816e0-29d1-49c7-a9c0-456c1bb2d665/profile_avatar_1776068841885.png",
+  profileImage: "/profile.png",
   
   education: [
     {
@@ -40,7 +40,7 @@ export const portfolioData = {
       tech: ["HTML", "CSS", "JavaScript"],
       github: "https://github.com/sudhirsurya",
       demo: "#",
-      image: "/@fs/C:/Users/skstm/.gemini/antigravity/brain/3ff816e0-29d1-49c7-a9c0-456c1bb2d665/movie_app_preview_1776068883682.png"
+      image: "/movie-app.png"
     },
     {
       title: "Personal Portfolio Website",
@@ -48,7 +48,7 @@ export const portfolioData = {
       tech: ["HTML", "CSS", "JavaScript", "React"],
       github: "https://github.com/sudhirsurya",
       demo: "#",
-      image: "/@fs/C:/Users/skstm/.gemini/antigravity/brain/3ff816e0-29d1-49c7-a9c0-456c1bb2d665/portfolio_preview_1776068931682.png"
+      image: "/portfolio-preview.png"
     }
   ],
 
